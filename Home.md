@@ -1,1 +1,6 @@
-Welcome to the teste wiki!
+Bem vindo ao jogo PROWLER
+
+Para manual clique [aqui](manual_usuario).
+
+Para manual técnico clique [aqui](manual_tecnico).
+
